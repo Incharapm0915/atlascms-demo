@@ -2,8 +2,8 @@
 title: "Proven on GitHub"
 slug: "proven-on-github"
 excerpt: "real commit"
-status: "draft"
-version: "1"
+status: "published"
+version: "2"
 ---
 
 # It works
